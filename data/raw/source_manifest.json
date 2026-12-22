@@ -1,0 +1,68 @@
+{
+  "generated_at_utc": "2026-12-22T09:27:53.263365+00:00",
+  "sources": {
+    "rental_report": {
+      "file": "data/raw/vic_rental_report.xlsx",
+      "url": "https://www.dffh.vic.gov.au/moving-annual-median-rent-suburb-and-town-june-quarter-2026",
+      "downloaded_at_utc": "2026-12-22T09:27:55.637029+00:00",
+      "size_bytes": 1177003,
+      "sha256": "df3e61a0a865e9fff236c9fe58013b4333d268e223b0258c9d7c22710e5bb997",
+      "dataset_name": "Moving Annual Rents by Suburb - Jun 2026",
+      "publisher": "Homes Victoria / DFFH (Residential Tenancies Bond Authority)",
+      "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "geographic_level": "Suburb / Town (Victoria)"
+    },
+    "ptv_stops": {
+      "file": "data/raw/ptv_stops.geojson",
+      "url": "https://opendata.transport.vic.gov.au/dataset/6d36dfd9-8693-4552-8a03-05eb29a391fd/resource/5e042efc-be28-4232-9a99-795d3742b29e/download/public_transport_stops.geojson",
+      "downloaded_at_utc": "2026-12-22T09:27:56.475870+00:00",
+      "size_bytes": 8645426,
+      "sha256": "c265d1de62bb7b756b974426f44988489424472d478d119a0ab82ccfc63d0bfe",
+      "dataset_name": "Public Transport Stops",
+      "publisher": "Department of Transport and Planning / Public Transport Victoria",
+      "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "geographic_level": "Point locations (lat/lon, WGS84)"
+    },
+    "abs_census_2021": {
+      "file": "data/raw/2021_GCP_SAL_for_VIC_short-header.zip",
+      "url": "https://www.abs.gov.au/census/find-census-data/datapacks/download/2021_GCP_SAL_for_VIC_short-header.zip",
+      "downloaded_at_utc": "2026-12-22T09:28:30.927916+00:00",
+      "size_bytes": 23480366,
+      "sha256": "050855f7ab05f592b571e1a781bcb5a55d2c10c6d93a8a6b0ed63e65c6ab50cf",
+      "dataset_name": "ABS 2021 Census General Community Profile - SAL (Victoria)",
+      "publisher": "Australian Bureau of Statistics (ABS)",
+      "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "geographic_level": "Suburbs and Localities (SAL 2021)",
+      "reference_period": "2021 Census",
+      "extracted_files": [
+        "2021Census_G01_VIC_SAL.csv",
+        "2021Census_G02_VIC_SAL.csv",
+        "2021Census_G43_VIC_SAL.csv",
+        "Metadata_2021_GCP_DataPack_R1_R2.xlsx"
+      ]
+    },
+    "vic_schools": {
+      "file": "data/raw/vic_schools.csv",
+      "url": "https://content.vic.gov.au/sites/default/files/2026-11/dv402-SchoolLocations2025.csv",
+      "downloaded_at_utc": "2026-12-22T09:28:44.955279+00:00",
+      "size_bytes": 534679,
+      "sha256": "d2703eaa7569483bfe17c88d083b01efc7747306aa24e2d9db0decb924d3d939",
+      "dataset_name": "School Locations 2025",
+      "publisher": "Department of Education Victoria (via DataVic)",
+      "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "geographic_level": "Point locations (lat/lon)"
+    },
+    "suburb_coordinates": {
+      "file": "data/external/australian_postcodes.csv",
+      "url": "https://raw.githubusercontent.com/matthewproctor/australianpostcodes/master/australian_postcodes.csv",
+      "downloaded_at_utc": "2026-12-22T09:28:46.180982+00:00",
+      "size_bytes": 8829731,
+      "sha256": "0cd6f0f9f70dafd4cda8d78d86f70233a12774e138a76e1331f6b9c4f3394dfc",
+      "dataset_name": "Australian Postcodes & Locality Centroids",
+      "publisher": "matthewproctor/australianpostcodes (community open dataset)",
+      "licence": "Community open data (verify upstream terms before redistribution)",
+      "geographic_level": "Locality / Postcode centroid (lat/lon, WGS84)"
+    }
+  },
+  "errors": {}
+}

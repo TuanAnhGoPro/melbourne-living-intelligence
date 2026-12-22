@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.streamlit/secrets.toml
+
+# Raw and external downloaded archives (reproducible via src/data/download_data.py)
+data/raw/*.zip
+data/raw/*.xlsx
+data/raw/*.geojson
+data/raw/*.csv
+data/raw/abs_2021_sal_vic/
+data/external/australian_postcodes.csv
+
+# Keep provenance manifest tracked
+!data/raw/source_manifest.json
+
+# OS files
+.DS_Store
+Thumbs.db
