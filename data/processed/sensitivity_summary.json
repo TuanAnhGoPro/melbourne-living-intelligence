@@ -1,0 +1,61 @@
+{
+  "n_suburbs_evaluated": 109,
+  "baseline_weights": {
+    "affordability": 0.25,
+    "transport": 0.25,
+    "lifestyle": 0.25,
+    "employment": 0.25
+  },
+  "profiles": {
+    "Balanced": {
+      "weights": {
+        "affordability": 0.3,
+        "transport": 0.25,
+        "lifestyle": 0.25,
+        "employment": 0.2
+      },
+      "spearman_rho_vs_baseline": 0.9971,
+      "p_value": 2.6485120686238373e-121,
+      "top10_overlap_count": 9,
+      "mean_abs_rank_shift": 1.65
+    },
+    "Affordability-first": {
+      "weights": {
+        "affordability": 0.55,
+        "transport": 0.2,
+        "lifestyle": 0.15,
+        "employment": 0.1
+      },
+      "spearman_rho_vs_baseline": 0.9326,
+      "p_value": 3.609356377638363e-49,
+      "top10_overlap_count": 4,
+      "mean_abs_rank_shift": 8.73
+    },
+    "Transit-first": {
+      "weights": {
+        "affordability": 0.2,
+        "transport": 0.5,
+        "lifestyle": 0.15,
+        "employment": 0.15
+      },
+      "spearman_rho_vs_baseline": 0.9795,
+      "p_value": 2.5514141618182318e-76,
+      "top10_overlap_count": 7,
+      "mean_abs_rank_shift": 4.99
+    },
+    "Amenities-first": {
+      "weights": {
+        "affordability": 0.2,
+        "transport": 0.2,
+        "lifestyle": 0.45,
+        "employment": 0.15
+      },
+      "spearman_rho_vs_baseline": 0.9812,
+      "p_value": 2.9745925901272576e-78,
+      "top10_overlap_count": 8,
+      "mean_abs_rank_shift": 4.7
+    }
+  },
+  "transport_rail_heavy_vs_equal_rho": 0.9597,
+  "generated_at_utc": "2026-12-22T09:35:50.877309+00:00"
+}

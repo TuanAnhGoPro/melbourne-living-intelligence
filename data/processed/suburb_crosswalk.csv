@@ -1,0 +1,169 @@
+zone_id,suburb_zone,raw_token,normalized_token,sal_code_2021,sal_name_2021,matched
+mel_balwyn,Balwyn,Balwyn,balwyn,SAL20123,Balwyn,True
+mel_blackburn,Blackburn,Blackburn,blackburn,SAL20252,Blackburn,True
+mel_box_hill,Box Hill,Box Hill,box hill,SAL20314,Box Hill (Vic.),True
+mel_bulleen_templestowe_doncaster,Bulleen-Templestowe-Doncaster,Bulleen,bulleen,SAL20386,Bulleen,True
+mel_bulleen_templestowe_doncaster,Bulleen-Templestowe-Doncaster,Templestowe,templestowe,SAL22483,Templestowe,True
+mel_bulleen_templestowe_doncaster,Bulleen-Templestowe-Doncaster,Doncaster,doncaster,SAL20771,Doncaster,True
+mel_burwood_ashburton,Burwood-Ashburton,Burwood,burwood,SAL20426,Burwood (Vic.),True
+mel_burwood_ashburton,Burwood-Ashburton,Ashburton,ashburton,SAL20077,Ashburton,True
+mel_camberwell_glen_iris,Camberwell-Glen Iris,Camberwell,camberwell,SAL20453,Camberwell (Vic.),True
+mel_camberwell_glen_iris,Camberwell-Glen Iris,Glen Iris,glen iris,SAL21010,Glen Iris (Vic.),True
+mel_canterbury_surrey_hills_mont_albert,Canterbury-Surrey Hills-Mont Albert,Canterbury,canterbury,SAL20468,Canterbury (Vic.),True
+mel_canterbury_surrey_hills_mont_albert,Canterbury-Surrey Hills-Mont Albert,Surrey Hills,surrey hills,SAL22399,Surrey Hills,True
+mel_canterbury_surrey_hills_mont_albert,Canterbury-Surrey Hills-Mont Albert,Mont Albert,mont albert,SAL21732,Mont Albert,True
+mel_chadstone_oakleigh,Chadstone-Oakleigh,Chadstone,chadstone,SAL20528,Chadstone,True
+mel_chadstone_oakleigh,Chadstone-Oakleigh,Oakleigh,oakleigh,SAL22000,Oakleigh,True
+mel_clayton,Clayton,Clayton,clayton,SAL20569,Clayton,True
+mel_doncaster_east_donvale,Doncaster East-Donvale,Doncaster East,doncaster east,SAL20772,Doncaster East,True
+mel_doncaster_east_donvale,Doncaster East-Donvale,Donvale,donvale,SAL20774,Donvale,True
+mel_east_hawthorn,East Hawthorn,East Hawthorn,hawthorn east,SAL21153,Hawthorn East,True
+mel_glen_waverley_mulgrave,Glen Waverley-Mulgrave,Glen Waverley,glen waverley,SAL21013,Glen Waverley,True
+mel_glen_waverley_mulgrave,Glen Waverley-Mulgrave,Mulgrave,mulgrave,SAL21827,Mulgrave (Vic.),True
+mel_hawthorn,Hawthorn,Hawthorn,hawthorn,SAL21152,Hawthorn (Vic.),True
+mel_kew,Kew,Kew,kew,SAL21336,Kew (Vic.),True
+mel_mount_waverley,Mount Waverley,Mount Waverley,mount waverley,SAL21816,Mount Waverley,True
+mel_nunawading_mitcham,Nunawading-Mitcham,Nunawading,nunawading,SAL21985,Nunawading,True
+mel_nunawading_mitcham,Nunawading-Mitcham,Mitcham,mitcham,SAL21706,Mitcham (Vic.),True
+mel_vermont_forest_hill_burwood_east,Vermont-Forest Hill-Burwood East,Vermont,vermont,SAL22627,Vermont,True
+mel_vermont_forest_hill_burwood_east,Vermont-Forest Hill-Burwood East,Forest Hill,forest hill,SAL20937,Forest Hill (Vic.),True
+mel_vermont_forest_hill_burwood_east,Vermont-Forest Hill-Burwood East,Burwood East,burwood east,SAL20427,Burwood East,True
+mel_albert_park_middle_park_west_st_kilda,Albert Park-Middle Park-West St Kilda,Albert Park,albert park,SAL20018,Albert Park (Vic.),True
+mel_albert_park_middle_park_west_st_kilda,Albert Park-Middle Park-West St Kilda,Middle Park,middle park,SAL21677,Middle Park (Vic.),True
+mel_albert_park_middle_park_west_st_kilda,Albert Park-Middle Park-West St Kilda,West St Kilda,st kilda west,SAL22345,St Kilda West,True
+mel_armadale,Armadale,Armadale,armadale,SAL20066,Armadale (Vic.),True
+mel_cbd_st_kilda_rd,CBD-St Kilda Rd,CBD,melbourne,SAL21640,Melbourne,True
+mel_cbd_st_kilda_rd,CBD-St Kilda Rd,St Kilda Rd,melbourne,SAL21640,Melbourne,True
+mel_carlton_north,Carlton North,Carlton North,carlton north,SAL20496,Carlton North,True
+mel_carlton_parkville,Carlton-Parkville,Carlton,carlton,SAL20495,Carlton (Vic.),True
+mel_carlton_parkville,Carlton-Parkville,Parkville,parkville,SAL22038,Parkville (Vic.),True
+mel_collingwood_abbotsford,Collingwood-Abbotsford,Collingwood,collingwood,SAL20616,Collingwood (Vic.),True
+mel_collingwood_abbotsford,Collingwood-Abbotsford,Abbotsford,abbotsford,SAL20002,Abbotsford (Vic.),True
+mel_docklands,Docklands,Docklands,docklands,SAL20766,Docklands,True
+mel_east_melbourne,East Melbourne,East Melbourne,east melbourne,SAL20830,East Melbourne,True
+mel_east_st_kilda,East St Kilda,East St Kilda,st kilda east,SAL22344,St Kilda East,True
+mel_elwood,Elwood,Elwood,elwood,SAL20867,Elwood,True
+mel_fitzroy,Fitzroy,Fitzroy,fitzroy,SAL20924,Fitzroy (Vic.),True
+mel_fitzroy_north_clifton_hill,Fitzroy North-Clifton Hill,Fitzroy North,fitzroy north,SAL20925,Fitzroy North,True
+mel_fitzroy_north_clifton_hill,Fitzroy North-Clifton Hill,Clifton Hill,clifton hill,SAL20574,Clifton Hill,True
+mel_flemington_kensington,Flemington-Kensington,Flemington,flemington,SAL20929,Flemington,True
+mel_flemington_kensington,Flemington-Kensington,Kensington,kensington,SAL21327,Kensington (Vic.),True
+mel_north_melbourne_west_melbourne,North Melbourne-West Melbourne,North Melbourne,north melbourne,SAL21966,North Melbourne,True
+mel_north_melbourne_west_melbourne,North Melbourne-West Melbourne,West Melbourne,west melbourne,SAL22757,West Melbourne,True
+mel_port_melbourne,Port Melbourne,Port Melbourne,port melbourne,SAL22107,Port Melbourne,True
+mel_prahran_windsor,Prahran-Windsor,Prahran,prahran,SAL22118,Prahran,True
+mel_prahran_windsor,Prahran-Windsor,Windsor,windsor,SAL22805,Windsor (Vic.),True
+mel_richmond_burnley,Richmond-Burnley,Richmond,richmond,SAL22170,Richmond (Vic.),True
+mel_richmond_burnley,Richmond-Burnley,Burnley,burnley,SAL20418,Burnley,True
+mel_south_melbourne,South Melbourne,South Melbourne,south melbourne,SAL22310,South Melbourne,True
+mel_south_yarra,South Yarra,South Yarra,south yarra,SAL22314,South Yarra,True
+mel_southbank,Southbank,Southbank,southbank,SAL22315,Southbank,True
+mel_st_kilda,St Kilda,St Kilda,st kilda,SAL22343,St Kilda (Vic.),True
+mel_toorak,Toorak,Toorak,toorak,SAL22547,Toorak,True
+mel_dromana_portsea,Dromana-Portsea,Dromana,dromana,SAL20788,Dromana,True
+mel_dromana_portsea,Dromana-Portsea,Portsea,portsea,SAL22113,Portsea,True
+mel_frankston,Frankston,Frankston,frankston,SAL20947,Frankston,True
+mel_hastings_flinders,Hastings-Flinders,Hastings,hastings,SAL21145,Hastings (Vic.),True
+mel_hastings_flinders,Hastings-Flinders,Flinders,flinders,SAL20930,Flinders (Vic.),True
+mel_mt_eliza_mornington_mt_martha,Mt Eliza-Mornington-Mt Martha,Mt Eliza,mount eliza,SAL21793,Mount Eliza,True
+mel_mt_eliza_mornington_mt_martha,Mt Eliza-Mornington-Mt Martha,Mornington,mornington,SAL21763,Mornington (Vic.),True
+mel_mt_eliza_mornington_mt_martha,Mt Eliza-Mornington-Mt Martha,Mt Martha,mount martha,SAL21803,Mount Martha,True
+mel_seaford_carrum_downs,Seaford-Carrum Downs,Seaford,seaford,SAL22249,Seaford (Vic.),True
+mel_seaford_carrum_downs,Seaford-Carrum Downs,Carrum Downs,carrum downs,SAL20508,Carrum Downs,True
+mel_bundoora_greensborough_hurstbridge,Bundoora-Greensborough-Hurstbridge,Bundoora,bundoora,SAL20399,Bundoora (Vic.),True
+mel_bundoora_greensborough_hurstbridge,Bundoora-Greensborough-Hurstbridge,Greensborough,greensborough,SAL21104,Greensborough,True
+mel_bundoora_greensborough_hurstbridge,Bundoora-Greensborough-Hurstbridge,Hurstbridge,hurstbridge,SAL21223,Hurstbridge,True
+mel_eltham_research_montmorency,Eltham-Research-Montmorency,Eltham,eltham,SAL20865,Eltham (Vic.),True
+mel_eltham_research_montmorency,Eltham-Research-Montmorency,Research,research,SAL22160,Research,True
+mel_eltham_research_montmorency,Eltham-Research-Montmorency,Montmorency,montmorency,SAL21735,Montmorency,True
+mel_fairfield_alphington,Fairfield-Alphington,Fairfield,fairfield,SAL20901,Fairfield (Vic.),True
+mel_fairfield_alphington,Fairfield-Alphington,Alphington,alphington,SAL20034,Alphington,True
+mel_heidelberg_heidelberg_west,Heidelberg-Heidelberg West,Heidelberg,heidelberg,SAL21167,Heidelberg,True
+mel_heidelberg_heidelberg_west,Heidelberg-Heidelberg West,Heidelberg West,heidelberg west,SAL21169,Heidelberg West,True
+mel_ivanhoe_ivanhoe_east,Ivanhoe-Ivanhoe East,Ivanhoe,ivanhoe,SAL21246,Ivanhoe (Vic.),True
+mel_ivanhoe_ivanhoe_east,Ivanhoe-Ivanhoe East,Ivanhoe East,ivanhoe east,SAL21247,Ivanhoe East,True
+mel_mill_park_epping,Mill Park-Epping,Mill Park,mill park,SAL21683,Mill Park,True
+mel_mill_park_epping,Mill Park-Epping,Epping,epping,SAL20878,Epping (Vic.),True
+mel_northcote,Northcote,Northcote,northcote,SAL21971,Northcote,True
+mel_preston,Preston,Preston,preston,SAL22121,Preston (Vic.),True
+mel_reservoir,Reservoir,Reservoir,reservoir,SAL22161,Reservoir (Vic.),True
+mel_thomastown_lalor,Thomastown-Lalor,Thomastown,thomastown,SAL22504,Thomastown,True
+mel_thomastown_lalor,Thomastown-Lalor,Lalor,lalor,SAL21452,Lalor,True
+mel_thornbury,Thornbury,Thornbury,thornbury,SAL22508,Thornbury,True
+mel_whittlesea,Whittlesea,Whittlesea,whittlesea,SAL22775,Whittlesea,True
+mel_broadmeadows_roxburgh_park,Broadmeadows-Roxburgh Park,Broadmeadows,broadmeadows,SAL20346,Broadmeadows (Vic.),True
+mel_broadmeadows_roxburgh_park,Broadmeadows-Roxburgh Park,Roxburgh Park,roxburgh park,SAL22208,Roxburgh Park,True
+mel_brunswick,Brunswick,Brunswick,brunswick,SAL20361,Brunswick (Vic.),True
+mel_coburg_pascoe_vale_south,Coburg-Pascoe Vale South,Coburg,coburg,SAL20596,Coburg,True
+mel_coburg_pascoe_vale_south,Coburg-Pascoe Vale South,Pascoe Vale South,pascoe vale south,SAL22042,Pascoe Vale South,True
+mel_craigieburn,Craigieburn,Craigieburn,craigieburn,SAL20661,Craigieburn,True
+mel_east_brunswick,East Brunswick,East Brunswick,brunswick east,SAL20362,Brunswick East,True
+mel_essendon,Essendon,Essendon,essendon,SAL20885,Essendon,True
+mel_gladstone_park_tullamarine,Gladstone Park-Tullamarine,Gladstone Park,gladstone park,SAL21004,Gladstone Park,True
+mel_gladstone_park_tullamarine,Gladstone Park-Tullamarine,Tullamarine,tullamarine,SAL22586,Tullamarine,True
+mel_keilor,Keilor,Keilor,keilor,SAL21314,Keilor,True
+mel_moonee_ponds_ascot_vale,Moonee Ponds-Ascot Vale,Moonee Ponds,moonee ponds,SAL21742,Moonee Ponds,True
+mel_moonee_ponds_ascot_vale,Moonee Ponds-Ascot Vale,Ascot Vale,ascot vale,SAL20075,Ascot Vale,True
+mel_oak_park_glenroy_fawkner,Oak Park-Glenroy-Fawkner,Oak Park,oak park,SAL21998,Oak Park,True
+mel_oak_park_glenroy_fawkner,Oak Park-Glenroy-Fawkner,Glenroy,glenroy,SAL21047,Glenroy (Vic.),True
+mel_oak_park_glenroy_fawkner,Oak Park-Glenroy-Fawkner,Fawkner,fawkner,SAL20909,Fawkner,True
+mel_pascoe_vale_coburg_north,Pascoe Vale-Coburg North,Pascoe Vale,pascoe vale,SAL22041,Pascoe Vale,True
+mel_pascoe_vale_coburg_north,Pascoe Vale-Coburg North,Coburg North,coburg north,SAL20597,Coburg North,True
+mel_sunbury,Sunbury,Sunbury,sunbury,SAL22391,Sunbury,True
+mel_west_brunswick,West Brunswick,West Brunswick,brunswick west,SAL20363,Brunswick West,True
+mel_bayswater,Bayswater,Bayswater,bayswater,SAL20173,Bayswater (Vic.),True
+mel_boronia,Boronia,Boronia,boronia,SAL20304,Boronia,True
+mel_croydon_lilydale,Croydon-Lilydale,Croydon,croydon,SAL20682,Croydon (Vic.),True
+mel_croydon_lilydale,Croydon-Lilydale,Lilydale,lilydale,SAL21504,Lilydale (Vic.),True
+mel_ferntree_gully,Ferntree Gully,Ferntree Gully,ferntree gully,SAL20917,Ferntree Gully,True
+mel_ringwood,Ringwood,Ringwood,ringwood,SAL22174,Ringwood (Vic.),True
+mel_rowville,Rowville,Rowville,rowville,SAL22207,Rowville,True
+mel_wantirna_scoresby,Wantirna-Scoresby,Wantirna,wantirna,SAL22685,Wantirna,True
+mel_wantirna_scoresby,Wantirna-Scoresby,Scoresby,scoresby,SAL22242,Scoresby,True
+mel_yarra_ranges,Yarra Ranges,Yarra Ranges,yarra ranges,,,False
+mel_altona,Altona,Altona,altona,SAL20035,Altona (Vic.),True
+mel_footscray,Footscray,Footscray,footscray,SAL20935,Footscray,True
+mel_keilor_east_avondale_heights,Keilor East-Avondale Heights,Keilor East,keilor east,SAL21316,Keilor East,True
+mel_keilor_east_avondale_heights,Keilor East-Avondale Heights,Avondale Heights,avondale heights,SAL20089,Avondale Heights,True
+mel_melton,Melton,Melton,melton,SAL21642,Melton (Vic.),True
+mel_newport_spotswood,Newport-Spotswood,Newport,newport,SAL21934,Newport (Vic.),True
+mel_newport_spotswood,Newport-Spotswood,Spotswood,spotswood,SAL22319,Spotswood,True
+mel_st_albans_deer_park,St Albans-Deer Park,St Albans,st albans,SAL22330,St Albans (Vic.),True
+mel_st_albans_deer_park,St Albans-Deer Park,Deer Park,deer park,SAL20729,Deer Park,True
+mel_sunshine,Sunshine,Sunshine,sunshine,SAL22395,Sunshine (Vic.),True
+mel_sydenham,Sydenham,Sydenham,sydenham,SAL22414,Sydenham (Vic.),True
+mel_werribee_hoppers_crossing,Werribee-Hoppers Crossing,Werribee,werribee,SAL22750,Werribee,True
+mel_werribee_hoppers_crossing,Werribee-Hoppers Crossing,Hoppers Crossing,hoppers crossing,SAL21203,Hoppers Crossing,True
+mel_west_footscray,West Footscray,West Footscray,west footscray,SAL22756,West Footscray,True
+mel_williamstown,Williamstown,Williamstown,williamstown,SAL22792,Williamstown (Vic.),True
+mel_yarraville_seddon,Yarraville-Seddon,Yarraville,yarraville,SAL22917,Yarraville,True
+mel_yarraville_seddon,Yarraville-Seddon,Seddon,seddon,SAL22256,Seddon (Vic.),True
+mel_berwick,Berwick,Berwick,berwick,SAL20224,Berwick,True
+mel_cranbourne,Cranbourne,Cranbourne,cranbourne,SAL20662,Cranbourne,True
+mel_dandenong,Dandenong,Dandenong,dandenong,SAL20707,Dandenong,True
+mel_dandenong_north_endeavour_hills,Dandenong North-Endeavour Hills,Dandenong North,dandenong north,SAL20708,Dandenong North,True
+mel_dandenong_north_endeavour_hills,Dandenong North-Endeavour Hills,Endeavour Hills,endeavour hills,SAL20871,Endeavour Hills,True
+mel_narre_warren_hampton_park,Narre Warren-Hampton Park,Narre Warren,narre warren,SAL21893,Narre Warren,True
+mel_narre_warren_hampton_park,Narre Warren-Hampton Park,Hampton Park,hampton park,SAL21133,Hampton Park,True
+mel_noble_park,Noble Park,Noble Park,noble park,SAL21952,Noble Park,True
+mel_pakenham,Pakenham,Pakenham,pakenham,SAL22027,Pakenham,True
+mel_springvale,Springvale,Springvale,springvale,SAL22328,Springvale (Vic.),True
+mel_aspendale_chelsea_carrum,Aspendale-Chelsea-Carrum,Aspendale,aspendale,SAL20079,Aspendale,True
+mel_aspendale_chelsea_carrum,Aspendale-Chelsea-Carrum,Chelsea,chelsea,SAL20537,Chelsea,True
+mel_aspendale_chelsea_carrum,Aspendale-Chelsea-Carrum,Carrum,carrum,SAL20507,Carrum,True
+mel_bentleigh,Bentleigh,Bentleigh,bentleigh,SAL20214,Bentleigh,True
+mel_brighton,Brighton,Brighton,brighton,SAL20337,Brighton (Vic.),True
+mel_brighton_east,Brighton East,Brighton East,brighton east,SAL20338,Brighton East,True
+mel_carnegie,Carnegie,Carnegie,carnegie,SAL20498,Carnegie,True
+mel_caulfield,Caulfield,Caulfield,caulfield,SAL20521,Caulfield,True
+mel_cheltenham,Cheltenham,Cheltenham,cheltenham,SAL20539,Cheltenham (Vic.),True
+mel_elsternwick,Elsternwick,Elsternwick,elsternwick,SAL20864,Elsternwick,True
+mel_hampton_beaumaris,Hampton-Beaumaris,Hampton,hampton,SAL21131,Hampton (Vic.),True
+mel_hampton_beaumaris,Hampton-Beaumaris,Beaumaris,beaumaris,SAL20182,Beaumaris (Vic.),True
+mel_malvern,Malvern,Malvern,malvern,SAL21586,Malvern (Vic.),True
+mel_malvern_east,Malvern East,Malvern East,malvern east,SAL21587,Malvern East,True
+mel_mentone_parkdale_mordialloc,Mentone-Parkdale-Mordialloc,Mentone,mentone,SAL21648,Mentone,True
+mel_mentone_parkdale_mordialloc,Mentone-Parkdale-Mordialloc,Parkdale,parkdale,SAL22037,Parkdale,True
+mel_mentone_parkdale_mordialloc,Mentone-Parkdale-Mordialloc,Mordialloc,mordialloc,SAL21760,Mordialloc,True
+mel_murrumbeena_hughesdale,Murrumbeena-Hughesdale,Murrumbeena,murrumbeena,SAL21849,Murrumbeena,True
+mel_murrumbeena_hughesdale,Murrumbeena-Hughesdale,Hughesdale,hughesdale,SAL21214,Hughesdale,True

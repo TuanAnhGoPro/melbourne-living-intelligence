@@ -1,0 +1,76 @@
+{
+  "generated_at_utc": "2026-12-22T09:35:41.021889+00:00",
+  "reference_periods": {
+    "rental_report": "Mar 2000 to Jun 2026",
+    "rental_latest": "Jun 2026",
+    "abs_census": "2021 Census (SAL)",
+    "schools": "2025",
+    "ptv_stops": "Latest DataVic / Transport Victoria snapshot"
+  },
+  "temporal_alignment_note": "Rental medians reflect moving annual leases ending Jun 2026, while demographic and income indicators come from the 2021 ABS Census. Suburb-level rent-to-income ratios are therefore proxy indicators and not contemporaneous household budgets.",
+  "row_counts": {
+    "rental_history": 78661,
+    "rental_latest": 744,
+    "suburb_zones": 110,
+    "composite_zones": 48,
+    "fully_matched_zones": 108,
+    "zero_match_zones": 1,
+    "ptv_stops_cleaned": 24600,
+    "ptv_mode_counts": {
+      "bus": 20858,
+      "tram": 2509,
+      "train": 1233
+    },
+    "schools_open_metro": 1543
+  },
+  "unmatched_crosswalk_tokens": [
+    {
+      "suburb_zone": "Yarra Ranges",
+      "raw_token": "Yarra Ranges"
+    }
+  ],
+  "suburb_missing_values": {
+    "postcode": 1,
+    "lga_name": 1,
+    "sa3_name": 1,
+    "area_sqkm": 1,
+    "population": 1,
+    "centroid_lat": 1,
+    "centroid_lon": 1,
+    "median_age": 1,
+    "median_personal_inc_weekly": 1,
+    "median_household_inc_weekly": 1,
+    "census_median_rent_2021": 1,
+    "median_mortgage_monthly": 1,
+    "avg_household_size": 1,
+    "share_age_20_34_pct": 1,
+    "share_age_0_19_pct": 1,
+    "share_age_65_plus_pct": 1,
+    "share_born_overseas_pct": 1,
+    "employment_to_pop_pct": 1,
+    "unemployment_rate_pct": 1,
+    "labour_force_participation_pct": 1,
+    "bachelor_plus_share_pct": 1,
+    "mobility_1y_pct": 1,
+    "census_year": 1,
+    "distance_cbd_km": 1,
+    "distance_deakin_burwood_km": 1,
+    "nearest_train_km": 1,
+    "train_stops_near": 1,
+    "train_stops_wide": 1,
+    "nearest_tram_km": 1,
+    "tram_stops_near": 1,
+    "tram_stops_wide": 1,
+    "nearest_bus_km": 1,
+    "bus_stops_near": 1,
+    "bus_stops_wide": 1,
+    "nearest_school_km": 1,
+    "schools_within_2km": 1,
+    "schools_within_3km": 1,
+    "pop_density_per_sqkm": 1,
+    "schools_per_sqkm_3km": 1,
+    "train_density_3km": 1,
+    "tram_density_2km": 1,
+    "bus_density_1_5km": 1
+  }
+}
