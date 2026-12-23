@@ -1,0 +1,92 @@
+{
+  "generated_at_utc": "2026-12-22T09:42:52.567155+00:00",
+  "n_suburbs_clustered": 109,
+  "features_used": [
+    "rent_all_weekly",
+    "affordability_ratio_pct",
+    "distance_cbd_km",
+    "log_pop_density",
+    "transport_score",
+    "lifestyle_score",
+    "employment_score",
+    "median_household_inc_weekly",
+    "median_age",
+    "share_age_20_34_pct",
+    "bachelor_plus_share_pct"
+  ],
+  "selected_k": 4,
+  "selection_rationale": "Chosen k=4 balancing internal validity (silhouette=0.278, bootstrap ARI=0.803) with urban interpretability across Greater Melbourne.",
+  "k_sweep": [
+    {
+      "k": 2,
+      "inertia": 743.53,
+      "silhouette": 0.3354,
+      "calinski_harabasz": 65.55,
+      "davies_bouldin": 1.1729,
+      "bootstrap_ari": 0.9719
+    },
+    {
+      "k": 3,
+      "inertia": 599.37,
+      "silhouette": 0.2673,
+      "calinski_harabasz": 53.02,
+      "davies_bouldin": 1.2099,
+      "bootstrap_ari": 0.9199
+    },
+    {
+      "k": 4,
+      "inertia": 511.61,
+      "silhouette": 0.2784,
+      "calinski_harabasz": 47.02,
+      "davies_bouldin": 1.1224,
+      "bootstrap_ari": 0.8032
+    },
+    {
+      "k": 5,
+      "inertia": 436.63,
+      "silhouette": 0.2738,
+      "calinski_harabasz": 45.4,
+      "davies_bouldin": 1.2517,
+      "bootstrap_ari": 0.7658
+    },
+    {
+      "k": 6,
+      "inertia": 377.16,
+      "silhouette": 0.2666,
+      "calinski_harabasz": 44.89,
+      "davies_bouldin": 1.191,
+      "bootstrap_ari": 0.8446
+    },
+    {
+      "k": 7,
+      "inertia": 344.04,
+      "silhouette": 0.2464,
+      "calinski_harabasz": 42.25,
+      "davies_bouldin": 1.1876,
+      "bootstrap_ari": 0.711
+    },
+    {
+      "k": 8,
+      "inertia": 308.82,
+      "silhouette": 0.2456,
+      "calinski_harabasz": 41.59,
+      "davies_bouldin": 1.1953,
+      "bootstrap_ari": 0.7257
+    }
+  ],
+  "comparison_hierarchical_ward": {
+    "silhouette": 0.2657,
+    "ari_vs_kmeans": 0.8732
+  },
+  "pca_explained_variance_ratio": [
+    0.5229,
+    0.2422
+  ],
+  "pca_cumulative_variance": 0.765,
+  "cluster_labels": {
+    "0": "Inner Transit & Young-Adult Hubs",
+    "1": "Outer Bayside / Fringe Suburbs",
+    "2": "Affluent Higher-Cost Suburbs",
+    "3": "Inner-Middle Balanced Value"
+  }
+}

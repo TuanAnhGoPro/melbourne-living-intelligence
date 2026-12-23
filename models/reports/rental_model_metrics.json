@@ -1,0 +1,224 @@
+{
+  "generated_at_utc": "2026-12-22T09:37:57.011054+00:00",
+  "reference_period": "Jun 2026",
+  "n_rows": 628,
+  "n_suburb_zones": 109,
+  "validation_scheme": "5-fold GroupKFold grouped by zone_id (prevents cross-property suburb leakage)",
+  "features_used": [
+    "property_type",
+    "distance_cbd_km",
+    "distance_deakin_burwood_km",
+    "log_pop_density",
+    "median_age",
+    "median_household_inc_weekly",
+    "median_personal_inc_weekly",
+    "avg_household_size",
+    "share_age_20_34_pct",
+    "share_age_65_plus_pct",
+    "share_born_overseas_pct",
+    "employment_to_pop_pct",
+    "unemployment_rate_pct",
+    "bachelor_plus_share_pct",
+    "mobility_1y_pct",
+    "nearest_train_km",
+    "train_density_3km",
+    "nearest_tram_km",
+    "tram_density_2km",
+    "nearest_bus_km",
+    "bus_density_1_5km",
+    "nearest_school_km",
+    "schools_per_sqkm_3km"
+  ],
+  "excluded_leaky_features": [
+    "rent_1y_ago",
+    "rent_5y_ago",
+    "census_median_rent_2021",
+    "affordability_ratio_pct",
+    "affordability_score",
+    "overall_living_score"
+  ],
+  "selected_model": "HistGradientBoosting",
+  "baseline_model": "Dummy (Median Baseline)",
+  "models": {
+    "Dummy (Median Baseline)": {
+      "oof_metrics": {
+        "mae": 173.53,
+        "rmse": 248.57,
+        "r2": -0.0712,
+        "mape_pct": 24.13
+      },
+      "cv_fold_std": {
+        "mae": 16.77,
+        "rmse": 31.07,
+        "r2": 0.0613
+      },
+      "fold_metrics": [
+        {
+          "mae": 154.36,
+          "rmse": 212.72,
+          "r2": -0.0057,
+          "mape_pct": 24.68
+        },
+        {
+          "mae": 188.64,
+          "rmse": 280.04,
+          "r2": -0.1415,
+          "mape_pct": 23.34
+        },
+        {
+          "mae": 153.24,
+          "rmse": 211.99,
+          "r2": -0.0038,
+          "mape_pct": 23.68
+        },
+        {
+          "mae": 192.77,
+          "rmse": 283.5,
+          "r2": -0.1353,
+          "mape_pct": 24.51
+        },
+        {
+          "mae": 178.87,
+          "rmse": 245.4,
+          "r2": -0.1053,
+          "mape_pct": 24.44
+        }
+      ]
+    },
+    "Ridge Regression": {
+      "oof_metrics": {
+        "mae": 78.69,
+        "rmse": 111.35,
+        "r2": 0.7851,
+        "mape_pct": 11.9
+      },
+      "cv_fold_std": {
+        "mae": 6.84,
+        "rmse": 14.57,
+        "r2": 0.0191
+      },
+      "fold_metrics": [
+        {
+          "mae": 69.88,
+          "rmse": 93.95,
+          "r2": 0.8038,
+          "mape_pct": 11.8
+        },
+        {
+          "mae": 82.03,
+          "rmse": 120.98,
+          "r2": 0.7869,
+          "mape_pct": 11.11
+        },
+        {
+          "mae": 74.52,
+          "rmse": 99.12,
+          "r2": 0.7805,
+          "mape_pct": 12.38
+        },
+        {
+          "mae": 89.9,
+          "rmse": 133.22,
+          "r2": 0.7493,
+          "mape_pct": 12.62
+        },
+        {
+          "mae": 77.17,
+          "rmse": 104.83,
+          "r2": 0.7983,
+          "mape_pct": 11.57
+        }
+      ]
+    },
+    "Random Forest": {
+      "oof_metrics": {
+        "mae": 54.73,
+        "rmse": 80.68,
+        "r2": 0.8872,
+        "mape_pct": 7.82
+      },
+      "cv_fold_std": {
+        "mae": 2.96,
+        "rmse": 9.63,
+        "r2": 0.0107
+      },
+      "fold_metrics": [
+        {
+          "mae": 53.04,
+          "rmse": 74.47,
+          "r2": 0.8767,
+          "mape_pct": 8.56
+        },
+        {
+          "mae": 59.71,
+          "rmse": 93.55,
+          "r2": 0.8726,
+          "mape_pct": 7.46
+        },
+        {
+          "mae": 50.76,
+          "rmse": 66.11,
+          "r2": 0.9024,
+          "mape_pct": 7.63
+        },
+        {
+          "mae": 55.28,
+          "rmse": 87.45,
+          "r2": 0.892,
+          "mape_pct": 7.32
+        },
+        {
+          "mae": 54.96,
+          "rmse": 79.16,
+          "r2": 0.885,
+          "mape_pct": 8.12
+        }
+      ]
+    },
+    "HistGradientBoosting": {
+      "oof_metrics": {
+        "mae": 50.98,
+        "rmse": 75.76,
+        "r2": 0.9005,
+        "mape_pct": 7.34
+      },
+      "cv_fold_std": {
+        "mae": 4.1,
+        "rmse": 10.15,
+        "r2": 0.0137
+      },
+      "fold_metrics": [
+        {
+          "mae": 48.94,
+          "rmse": 68.61,
+          "r2": 0.8954,
+          "mape_pct": 7.96
+        },
+        {
+          "mae": 51.7,
+          "rmse": 85.06,
+          "r2": 0.8947,
+          "mape_pct": 6.51
+        },
+        {
+          "mae": 44.29,
+          "rmse": 58.37,
+          "r2": 0.9239,
+          "mape_pct": 6.71
+        },
+        {
+          "mae": 53.92,
+          "rmse": 83.34,
+          "r2": 0.9019,
+          "mape_pct": 7.21
+        },
+        {
+          "mae": 56.06,
+          "rmse": 80.16,
+          "r2": 0.8821,
+          "mape_pct": 8.29
+        }
+      ]
+    }
+  }
+}
